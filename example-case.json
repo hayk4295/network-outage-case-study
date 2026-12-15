@@ -1,0 +1,13 @@
+{
+  "window_start": "2026-12-12T09:00:00Z",
+  "window_end": "2026-12-12T09:18:00Z",
+  "services": ["office portal", "guest sign-in"],
+  "events": [
+    {"id":"E01","time":"2026-12-12T09:00:00Z","kind":"up","service":"office portal","source":"synthetic monitor","detail":"Expected response recorded."},
+    {"id":"E02","time":"2026-12-12T09:04:00Z","kind":"down","service":"office portal","source":"synthetic monitor","detail":"Health request timed out."},
+    {"id":"E03","time":"2026-12-12T09:06:00Z","kind":"down","service":"guest sign-in","source":"synthetic monitor","detail":"First sampled sign-in timed out."},
+    {"id":"E04","time":"2026-12-12T09:07:00Z","kind":"note","source":"fictional shift log","detail":"Operator noted a recent switch change; timing alone does not determine cause."},
+    {"id":"E05","time":"2026-12-12T09:11:00Z","kind":"up","service":"office portal","source":"synthetic monitor","detail":"Expected response recorded."},
+    {"id":"E06","time":"2026-12-12T09:14:00Z","kind":"up","service":"guest sign-in","source":"synthetic monitor","detail":"Synthetic sign-in succeeded."}
+  ]
+}
